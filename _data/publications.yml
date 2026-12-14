@@ -1,4 +1,42 @@
 international:
+  - year: 2026
+    entries:
+      - title: "Robust Multi-Agent Path Finding Method for Obstacles and Environmental Changes in Factory Environments"
+        authors: "Seihoon Park, Jinwon Lee, Geonhyeok Park, Ikhyeon Cho, Seongjoon Moon, Woojin Chung"
+        conference: "Sensors"
+        link: ""
+      - title: "Graph-Based Local Coordination for Deadlock Prevention in Multi-AMR Systems"
+        authors: "Keundong Kang, Soonhwan Kwon, Seihoon Park, Seongjoon Moon, Ikhyeon Cho, Woojin Chung"
+        conference: "2026 23rd International Conference on Ubiquitous Robots (UR)"
+        link: ""
+      - title: "Field Deployment of Self-Supervised Traversability Estimation in Outdoor Environments"
+        authors: "Ikhyeon Cho, Geonhyeok Park, Keundong Kang, Woojin Chung"
+        conference: "2026 23rd International Conference on Ubiquitous Robots (UR)"
+        link: ""
+      - title: "Object-Level Obstacle Map Management for Multi-Robot Navigation Systems in Semi-Static Environments"
+        authors: "Geonhyeok Park, Seihoon Park, Seongjoon Moon, Ikhyeon Cho, Jinwon Lee, Woojin Chung"
+        conference: "2026 23rd International Conference on Ubiquitous Robots (UR)"
+        link: ""
+      - title: "Outdoor Mobile Robot Navigation System Leveraging 3D LiDAR-based Localization"
+        authors: "Geonhyeok Park, Soonhwan Kwon, Ikhyeon Cho, Woojin Chung"
+        conference: "2026 23rd International Conference on Ubiquitous Robots (UR)"
+        link: ""
+
+  - year: 2025
+    entries:
+      - title: "Multi-Robot Path Planning for High-Density Parking Environments Considering Efficiency and Fairness"
+        authors: "Jinhyuk Lee, Woojin Chung"
+        conference: "Sensors"
+        link: ""
+      - title: "A Multi Target Safe Interval Path Planning Algorithm for Multi-Agent Pickup and Delivery"
+        authors: "Keundong Kang, Woojin Chung"
+        conference: "IEEE International Conference on Control, Automation and Systems (ICCAS)"
+        link: ""
+      - title: "Refining Ground Truth in Multi-Session Datasets for Advancing Global Localization Benchmarking"
+        authors: "Geonhyeok Park, Woojin Chung"
+        conference: "IEEE International Conference on Control, Automation and Systems (ICCAS)"
+        link: ""
+
   - year: 2024
     entries:
       - title: "Learning Self-Supervised Traversability With Navigation Experiences of Mobile Robots: A Risk-Aware Self-Training Approach"
@@ -518,6 +556,21 @@ international:
 
 
 domestic:
+  - year: 2026
+    entries:
+      - title: "실외 이동로봇의 위험지형 자가인식 및 경험 기반 주행가능영역 학습 기법"
+        authors: "조익현, 정우진"
+        conference: "2026 한국로봇종합학술대회 (KRoC)"
+        link: ""
+      - title: "실외 이동로봇을 위한 맵 매칭 불확실성 추정을 활용한 LiDAR 기반 위치추정"
+        authors: "박건혁, 정우진"
+        conference: "2026 한국로봇종합학술대회 (KRoC)"
+        link: ""
+      - title: "지연 견고성을 갖춘 그래프 기반 다중로봇 경로 계획"
+        authors: "박세훈, 정우진"
+        conference: "2026 한국로봇종합학술대회 (KRoC)"
+        link: ""
+
   - year: 2025
     entries:
       - title: "교착 방지를 위한 실시간 다중 로봇 주행 계획"
